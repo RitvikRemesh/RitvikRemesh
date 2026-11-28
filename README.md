@@ -99,6 +99,8 @@
 
 <br>
 
+
+
 <p align="center">
 
 <img src="https://img.shields.io/badge/AI_Hackathon-Merit_Position-gold?style=for-the-badge" />
@@ -106,6 +108,59 @@
 <img src="https://img.shields.io/badge/ThinkerHub-Campus_Leader-success?style=for-the-badge" />
 
 </p>
+
+<br><br>
+
+## 🚀 Featured Projects
+
+### 🔐 XMO — Privacy-Focused Messaging Platform
+
+> A privacy-focused messaging SuperApp built around Matrix,
+> supporting real-time communication, group messaging,
+> encrypted media, cross-device synchronization,
+> **WebRTC communication**, wallet authentication
+> and media streaming.
+
+`Flutter` `Dart` `Matrix` `Synapse` `PostgreSQL` `Firebase` `WebRTC` `Docker`
+
+<br>
+
+---
+
+### 🌐 Personal Portfolio — Full-Stack Website
+
+> A modern, responsive portfolio website showcasing technical
+> skills, projects, achievements and professional experience.
+> Features **interactive animations**, REST API integration,
+> Docker containerization and automated CI workflows.
+
+`React` `TypeScript` `Python` `FastAPI` `Vite` `Docker` `Nginx` `GitHub Actions`
+
+<br>
+
+---
+
+### 💰 Money Manager — Personal Finance Application
+
+> A local-first personal finance application designed to
+> manage income, expenses and daily transactions.
+> Features **interactive financial dashboards**, category
+> management, transaction filtering and offline data storage.
+
+`Flutter` `Dart` `Hive` `Material 3`
+
+<br>
+
+---
+
+### 🛡️ AI-Powered Security Monitoring — Application Concept
+
+> An intelligent security monitoring concept designed to
+> identify suspicious login attempts, unusual user activities
+> and potential security threats through **AI-powered alerts**
+> and a centralized monitoring dashboard.
+
+`React` `Python` `FastAPI` `Machine Learning` `Cybersecurity`
 
 <br><br>
 
