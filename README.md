@@ -29,7 +29,7 @@
 
 
 
-
+<br><br><br>
 
 
 ## Tech Stack
@@ -48,3 +48,53 @@
 
 ### Development Tools
 <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+
+<br><br><br>
+
+
+## Achievements & Experience
+
+<table align="center" width="100%">
+  <tr>
+    <td align="center" width="50%">
+      <h2>🏆</h2>
+      <b>TCS iON AI Hackathon</b>
+      <br>
+      Merit Position
+      <br>
+      <i>2026</i>
+      <br><br>
+    </td>
+    <td align="center" width="50%">
+      <h2>🚀</h2>
+      <b>ThinkerHub</b>
+      <br>
+      Campus Leader
+      <br>
+      <i>Calicut University</i>
+      <br><br>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <h2>🎓</h2>
+      <b>Master of Computer Applications</b>
+      <br>
+      MCA Student
+      <br>
+      <i>LEAD College of Management</i>
+      <br><br>
+    </td>
+    <td align="center" width="50%">
+      <h2>💻</h2>
+      <b>Application & Backend Development</b>
+      <br>
+      Full-Stack Projects
+      <br>
+      <i>React · FastAPI · Flutter</i>
+      <br><br>
+    </td>
+  </tr>
+</table>
+
+<br><br><br><br><br>
