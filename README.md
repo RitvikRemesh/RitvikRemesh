@@ -26,3 +26,25 @@
 </a>
 
 </p>
+
+
+
+
+
+
+## Tech Stack
+
+### Frontend Development
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,flutter,dart" />
+
+### Backend Development
+<img src="https://skillicons.dev/icons?i=python,fastapi,java" />
+
+### Databases
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres" />
+
+### Cloud and DevOps
+<img src="https://skillicons.dev/icons?i=aws,docker,linux,nginx,githubactions" />
+
+### Development Tools
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
