@@ -97,7 +97,23 @@
   </tr>
 </table>
 
-<br><br><br><br><br>
+<br>
+
+<p align="center">
+
+<img src="https://img.shields.io/badge/AI_Hackathon-Merit_Position-gold?style=for-the-badge" />
+
+<img src="https://img.shields.io/badge/ThinkerHub-Campus_Leader-success?style=for-the-badge" />
+
+</p>
+
+<br><br>
+
+## GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=RitvikRemesh&theme=radical&no-frame=true&no-bg=true&column=6" />
+</p>
 
 <br><br>
 
