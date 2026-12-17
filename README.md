@@ -1,4 +1,4 @@
-<h1 align="center">Ritvik Remesh</h1>
+<h1 align="center">RITVIK REMESH</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=MCA+Student;Full+Stack+Developer;AI+and+Cloud+Enthusiast;Building+Digital+Solutions" />
