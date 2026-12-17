@@ -172,18 +172,22 @@
 
 <br><br>
 
-## Contribution Activity
 
 ## 👻 Contribution Activity
 
-<p align="center">
-  <img
-    src="https://raw.githubusercontent.com/RitvikRemesh/RitvikRemesh/output/pacman-contribution-graph-dark.svg"
-    width="100%"
-    alt="Pac-Man Contribution Animation"
-  />
-</p>
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/RitvikRemesh/RitvikRemesh/arcade-output/pacman-contribution-graph-dark.svg">
 
-<br><br>
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/RitvikRemesh/RitvikRemesh/arcade-output/pacman-contribution-graph.svg">
+
+  <img
+    alt="Pac-Man Contribution Graph"
+    src="https://raw.githubusercontent.com/RitvikRemesh/RitvikRemesh/arcade-output/pacman-contribution-graph.svg"
+    width="100%">
+</picture>
 
 <br><br>
