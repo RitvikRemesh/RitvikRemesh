@@ -3,7 +3,12 @@ name: Generate Pac-Man Animation
 on:
   schedule:
     - cron: "0 */12 * * *"
+
   workflow_dispatch:
+
+  push:
+    branches:
+      - main
 
 permissions:
   contents: write
@@ -14,16 +19,16 @@ jobs:
     timeout-minutes: 20
 
     steps:
-      - name: Generate Pac-Man
+      - name: Generate Pac-Man contribution graph
         uses: abozanona/pacman-contribution-graph@main
         with:
           github_user_name: RitvikRemesh
           games: pacman
 
-      - name: Publish Animation
+      - name: Publish animation
         uses: crazy-max/ghaction-github-pages@v4
         with:
-          target_branch: output
+          target_branch: arcade-output
           build_dir: dist
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
